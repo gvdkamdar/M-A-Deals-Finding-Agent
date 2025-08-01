@@ -1,0 +1,15 @@
+{
+  "bank_aliases": {
+    "J.P. MORGAN": "JPMC",
+    "JPMORGAN CHASE": "JPMC",
+    "JPM": "JPMC",
+    "GOLDMAN SACHS": "GS",
+    "MORGAN STANLEY": "MS"
+  },
+  "sector_aliases": {
+    "TECH": "TECH",
+    "TECHNOLOGY": "TECH",
+    "HEALTHCARE": "HEALTHCARE",
+    "HEALTH CARE": "HEALTHCARE"
+  }
+}
